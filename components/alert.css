@@ -1,0 +1,24 @@
+.n-alert {
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--n-color-border);
+  border-radius: var(--n-radius);
+  background: var(--n-color-surface);
+}
+
+.n-alert--success {
+  border-color: var(--n-color-success);
+  background: var(--n-color-success-surface);
+  color: var(--n-color-success);
+}
+
+.n-alert--warning {
+  border-color: var(--n-color-warning);
+  background: var(--n-color-warning-surface);
+  color: var(--n-color-warning);
+}
+
+.n-alert--danger {
+  border-color: var(--n-color-danger);
+  background: var(--n-color-danger-surface);
+  color: var(--n-color-danger);
+}
