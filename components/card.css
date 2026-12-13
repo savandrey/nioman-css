@@ -1,0 +1,13 @@
+.n-card {
+  padding: var(--n-space);
+  border: 1px solid var(--n-color-border);
+  border-radius: var(--n-radius);
+  background: var(--n-color-surface);
+  box-shadow: var(--n-shadow);
+}
+
+.n-card__title {
+  margin: 0 0 0.5rem;
+  font-size: 1.125rem;
+  line-height: 1.5;
+}

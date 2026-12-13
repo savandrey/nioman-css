@@ -1,0 +1,17 @@
+@import "./config.css";
+@import "./components/button.css";
+@import "./components/card.css";
+@import "./components/form.css";
+@import "./components/alert.css";
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--n-color-text);
+  font-family: var(--n-font-family);
+}

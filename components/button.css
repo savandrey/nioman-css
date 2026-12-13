@@ -1,0 +1,49 @@
+.n-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.875rem;
+  border: 1px solid transparent;
+  border-radius: var(--n-radius);
+  background: var(--n-color-surface);
+  color: var(--n-color-text);
+  font: inherit;
+  line-height: 1.5;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.n-button:hover {
+  filter: brightness(0.96);
+}
+
+.n-button:focus-visible {
+  outline: 2px solid var(--n-color-primary);
+  outline-offset: 2px;
+}
+
+.n-button:disabled,
+.n-button[aria-disabled="true"] {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.n-button--primary {
+  background: var(--n-color-primary);
+  color: var(--n-color-on-primary);
+}
+
+.n-button--primary:hover {
+  background: var(--n-color-primary-hover);
+  filter: none;
+}
+
+.n-button--secondary {
+  border-color: var(--n-color-border);
+}
+
+.n-button--danger {
+  background: var(--n-color-danger);
+  color: var(--n-color-on-primary);
+}
